@@ -4,7 +4,7 @@ Interactive endodontic cart configurator prototype created for an ASI sales demo
 
 Demo: https://asi-configurator.vercel.app
 
-Source: https://github.com/jakobkjerstad/asi-configurator
+Source: https://github.com/DelegateIQ/asi-configurator
 
 ## Preview
 
